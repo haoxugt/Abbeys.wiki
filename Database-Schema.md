@@ -2,4 +2,4 @@
 
 ![db-schema]
 
-[db-schema]: https://github.com/haoxugt/Abbeys/images/airbnb-db-schema.png
+[db-schema]: https://github.com/haoxugt/Abbeys/tree/dev/images/airbnb-db-schema.png
